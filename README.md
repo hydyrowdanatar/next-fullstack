@@ -1,94 +1,36 @@
-# Next.js Full Stack Project
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## With Next.js 15 and React 19
+## Getting Started
 
-In this series, we’ll build a full stack web application for a Computer Repair Shop that manages customers and repair tickets.
+First, run the development server:
 
-### Gratitude 
-
-This Next.js Full Stack Project tutorial series is made possible by [Sentry](https://bit.ly/try-sentry-dg). I consider [Sentry](https://bit.ly/try-sentry-dg) to be an essential part of my tech stack, and we will be using [Sentry](https://bit.ly/try-sentry-dg) in this Next.js full stack project.
-
-![Next.js Full Stack Project](./readme-banner.png?raw=true)
-
-## Lesson Help
-If you get stuck on any lesson in the series, (1) navigate to the course branch for your current lesson and (2) view or (3) download the code for more help.
-
-![Preview of downloading code in github](./github.png?raw=true)
-
-## Prerequisites
-In this series, I’ll assume you have an intermediate skill level and are not a beginner. You should have some experience with React and understand a full stack project includes both client and server code environments. Prior experience with Next.js is not required.
-
-### 💻 You will need:
-- [Node.js (npm / npx)](https://nodejs.org/)
-
-### 💻 Recommended Tools:
-- [VS Code](https://code.visualstudio.com/)
-- [git & git bash](https://git-scm.com/)
-
-## Project Setup
-
-```sh
-npm install --legacy-peer-deps
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
+```bash
 npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
 ```
 
-### Compile and Minify for Production
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-```sh
-npm run build
-```
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-## After You Have Completed the Lessons
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-I am attempting to keep a deployed version of this project up-to-date with the latest dependencies and changes in the Next.js ecosystem. You can [view the repository with my latest changes here](https://github.com/gitdagray/comp-repair-shop).
+## Learn More
 
----
+To learn more about Next.js, take a look at the following resources:
 
-### 📚 References
-- 🔗 [Next.js](https://nextjs.org/)
-- 🔗 [React](https://react.dev/)
-- 🔗 [TypeScript](https://www.typescriptlang.org/)
-- 🔗 [TailwindCSS](https://tailwindcss.com/)
-- 🔗 [ShadCN/ui](https://ui.shadcn.com/)
-- 🔗 [Sentry](https://bit.ly/sentry-docs-dg)
-- 🔗 [Kinde Auth](https://kinde.com/dgray-nextjsstack/)
-- 🔗 [Neon Postgres](https://fyi.neon.tech/davegray)
-- 🔗 [Drizzle ORM](https://orm.drizzle.team/)
-- 🔗 [react-hook-form](https://react-hook-form.com/)
-- 🔗 [Zod](https://zod.dev/)
-- 🔗 [next-safe-action](https://next-safe-action.dev/)
-- 🔗 [TanStack Table](https://tanstack.com/table/latest)
-- 🔗 [Vercel](https://vercel.com/home)
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
----
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-### Author Links
+## Deploy on Vercel
 
-👋 Hello, I'm Dave Gray.
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-👉 [My Courses](https://courses.davegray.codes/)
-
-✅ [Check out my YouTube Channel with hundreds of tutorials](https://www.youtube.com/DaveGrayTeachesCode).
-
-🚩 [Subscribe to my channel](https://bit.ly/3nGHmNn)
-
-💖 [Support My Content](https://patreon.com/davegray)
-
-☕ [Buy Me A Coffee](https://buymeacoffee.com/DaveGray)
-
-🚀 Follow Me:
-
-- 🔗 [Twitter](https://twitter.com/yesdavidgray)
-- 🔗 [LinkedIn](https://www.linkedin.com/in/davidagray/)
-- 🔗 [Blog](https://davegray.codes)
-
----
-
-### 🎓 Academic Honesty
-
-**DO NOT COPY FOR AN ASSIGNMENT** - Avoid plagiarism and adhere to the spirit of this [Academic Honesty Policy](https://www.freecodecamp.org/news/academic-honesty-policy/).
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
